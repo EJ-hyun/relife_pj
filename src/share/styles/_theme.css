@@ -1,0 +1,104 @@
+@theme {
+  --font-main: "Pretendard Variable", sans-serif;
+  --font-accent: "Pretendard Variable", sans-serif;
+  --font-logo: "Pretendard Variable", sans-serif;
+  --background-white: #f5f5f5;
+  --background-gray: #c6c6c6;
+  --white: #ffffff;
+  --gray-10: #f5f5f5;
+  --gray-50: #f0f0f0;
+  --gray-800: #303030;
+  --black: #000000;
+  --yellow: #ffd700;
+  --deep-navy: #0f1a2b;
+  --midnight-blue: #1c2e4a;
+  --ivory: #bdc4d4;
+  --buttercream: #d1cfc9;
+  --dusty-blue: #52677d;
+  --shadow-sm: 1px 1px 5px 0 #b7b7b7;
+  --shadow-pin: 4px 10px 3px rgba(85, 85, 85, 0.9);
+  --shadow-md: 3px 3px 3px 0 #b7b7b7;
+  --shadow-book: 4px 10px 10px 0 rgba(85, 85, 85, 0.9);
+  --shadow-book-pick: 4px 10px 30px 0 #e0ab0f;
+}
+
+@keyframes arrow-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  60% {
+    opacity: 0.6;
+    transform: translateY(-4px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes arrow-up {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  20% {
+    transform: translateY(8px);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+}
+
+@keyframes form-right-lg {
+  0% {
+    transform: translateX(-520px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes form-right-md {
+  0% {
+    transform: translateX(-384px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes form-right-sm {
+  0% {
+    transform: translateX(-288px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes form-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-520px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
